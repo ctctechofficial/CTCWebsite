@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://YOUR-DOMAIN-HERE/sitemap.xml
+Sitemap: https://ctcwebsite-production.up.railway.app/sitemap.xml
